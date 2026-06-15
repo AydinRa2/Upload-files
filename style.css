@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #6d28d9, #8b5cf6);
+    padding: 20px;
+}
+
+.file-uploader {
+    width: min(500px, 100%);
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.file-uploader .uploader-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    background: #f3f4f6;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.uploader-header .uploader-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #111827;
+}
+
+.uploader-header .file-completed-status {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #4b5563;
+}
+
+.file-uploader .file-list {
+    list-style: none;
+    width: 100%;
+    padding-bottom: 10px;
+    max-height: 400px;
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #a78bfa transparent;
+}
+
+.file-uploader .file-list:has(li) {
+    padding: 20px;
+}
+
+.file-list .file-item {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+.file-list .file-item .file-extension {
+    height: 50px;
+    width: 50px;
+    flex-shrink: 0;
+    color: #fff;
+    border-radius: 14px;
+    display: flex;
+    text-transform: uppercase;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4c1d95, #7c3aed);
+    font-weight: 700;
+    font-size: 0.85rem;
+    box-shadow: 0 8px 18px rgba(124, 58, 237, 0.25);
+}
+
+.file-list .file-item .file-content-wrapper {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-list .file-item .file-content {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.file-list .file-item .file-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 4px;
+    word-break: break-word;
+}
+
+.file-list .file-item .file-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.file-list .file-item .file-info small {
+    color: #6b7280;
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.file-list .file-item .file-info .file-status {
+    color: #7c3aed;
+    font-weight: 600;
+}
+
+.file-list .file-item .cancel-button {
+    border: none;
+    background: #f3f4f6;
+    color: #6b7280;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+    flex-shrink: 0;
+}
+
+.file-list .file-item .cancel-button:hover {
+    color: #ef4444;
+    background: #fee2e2;
+    transform: scale(1.05);
+}
+
+.file-list .file-item .file-progress-bar {
+    width: 100%;
+    height: 6px;
+    margin-top: 14px;
+    border-radius: 999px;
+    background: #ede9fe;
+    overflow: hidden;
+}
+
+.file-list .file-item .file-progress-bar .file-progress {
+    width: 0%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #7c3aed, #a855f7);
+}
+
+.file-uploader .file-upload-box {
+    margin: 0 20px 20px;
+    border-radius: 12px;
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #c4b5fd;
+    background: #faf5ff;
+    transition: all 0.2s ease;
+}
+
+.file-uploader .file-upload-box.active {
+    border: 2px solid #5145BA;
+    background: #F3F6FF;
+}
+
+.file-uploader .file-upload-box:hover {
+    background: #f3e8ff;
+    border-color: #8b5cf6;
+}
+
+.file-uploader .file-upload-box .box-title {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #6b7280;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.file-uploader .file-upload-box.active .box-title {
+    pointer-events: none;
+}
+
+.file-upload-box .box-title .file-browse-button {
+    color: #6d28d9;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.file-upload-box .box-title .file-browse-button:hover {
+    text-decoration: underline;
+}
